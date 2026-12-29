@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.aterist.dunkuben",
+      "sha256_cert_fingerprints": [
+        "5A:B1:5E:68:91:C0:37:89:3B:1E:F7:9E:2D:E2:C7:B6:91:F4:E5:B8:8B:D3:06:1E:CA:4F:8D:CE:C2:24:EE:E6"
+      ]
+    }
+  }
+]

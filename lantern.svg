@@ -1,0 +1,8 @@
+<!-- Concept by Fırat Yıldırım | Developed with ChatGPT -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <g stroke="#ffcc75" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+    <circle cx="24" cy="7" r="4.5"/>
+    <path d="m10 19 12-8h4l12 8zm4 1-4 19q14 6 28 0l-4-19"/>
+  </g>
+  <path fill="#fff4d7" d="M24 22c1 5 6 7 6 11a6 6 0 0 1-12 0c0-3 2-5 3-6l1 3z"/>
+</svg>
